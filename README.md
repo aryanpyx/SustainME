@@ -102,5 +102,5 @@ Don't forget to give the project a star! Thanks again!
 5.  Open a Pull Request
 
 
-**Try the app** 
+**Try the app :** 
 https://comfy-tapioca-047afb.netlify.app/
