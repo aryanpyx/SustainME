@@ -101,11 +101,4 @@ Don't forget to give the project a star! Thanks again!
 4.  Push to the Branch (`git push origin feature/AmazingFeature`)
 5.  Open a Pull Request
 
-## License
 
-Distributed under the MIT License. See `LICENSE` for more information. *(Note: If you have a specific license file, ensure it's present in your project root.)*
-
-## Contact
-
-Your Name - [your_email@example.com](mailto:your_email@example.com)
-Project Link: [https://github.com/your_username/your_project_name](https://github.com/your_username/your_project_name) *(Note: Update with your actual GitHub project link and contact information.)*
